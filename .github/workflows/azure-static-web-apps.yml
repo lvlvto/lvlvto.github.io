@@ -30,6 +30,9 @@ jobs:
         run: bundle exec jekyll build
         env:
           JEKYLL_ENV: production
+          # The github-pages gem looks these up itself on Pages; here it has to be told.
+          PAGES_REPO_NWO: ${{ github.repository }}
+          JEKYLL_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Upload to Azure
         uses: Azure/static-web-apps-deploy@v1
