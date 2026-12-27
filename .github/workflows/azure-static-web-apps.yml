@@ -1,6 +1,7 @@
 # Builds the Jekyll site the way GitHub Pages does (github-pages gem) and
-# uploads the result to Azure Static Web Apps. GitHub Pages keeps serving
-# lvlvto.github.io from the same branch until the move to kursoftware.com.
+# uploads the result to Azure Static Web Apps, which serves kursoftware.com.
+# GitHub Pages keeps serving lvlvto.github.io from the same branch so old
+# store and in-app links keep working.
 name: Deploy to Azure Static Web Apps
 
 on:
