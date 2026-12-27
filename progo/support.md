@@ -1,7 +1,8 @@
 ---
 layout: page
 title: "Progo — Support"
-permalink: /progress-tracker/support
+permalink: /progo/support
+redirect_from: /progress-tracker/support
 ---
 
 **Last updated: October 6, 2026**
@@ -41,7 +42,7 @@ gone from the list, check that **Pin to Widget** is still on.
 No. Progo works without signing up, and your activities are stored on your
 phone. It also works offline. The app sends anonymous usage statistics, never
 the content of your activities — details in the
-[Privacy Policy](/progress-tracker/privacy-policy).
+[Privacy Policy](/progo/privacy-policy).
 
 ### What happens to my data if I delete the app?
 
@@ -71,5 +72,5 @@ English, Polish, German and Spanish. Change it in Settings → Language.
 
 ## Legal
 
-[Privacy Policy](/progress-tracker/privacy-policy) ·
-[Terms and Conditions](/progress-tracker/terms-and-conditions)
+[Privacy Policy](/progo/privacy-policy) ·
+[Terms and Conditions](/progo/terms-and-conditions)

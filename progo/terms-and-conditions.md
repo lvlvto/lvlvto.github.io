@@ -1,7 +1,8 @@
 ---
 layout: page
 title: "Progo — Terms and Conditions"
-permalink: /progress-tracker/terms-and-conditions
+permalink: /progo/terms-and-conditions
+redirect_from: /progress-tracker/terms-and-conditions
 ---
 
 **Last updated: October 6, 2026**

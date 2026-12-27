@@ -4,6 +4,7 @@ url: "https://kursoftware.com"
 markdown: kramdown
 plugins:
   - jekyll-seo-tag
+  - jekyll-redirect-from
 
 # Campaign tags added to every store link, so installs that start on this site
 # show up as their own source in App Store Connect and Play Console.
