@@ -18,7 +18,7 @@
 #
 # Apps are listed on the home page in the order they appear here.
 
-- slug: progress-tracker
+- slug: progo
   name: Progo
   tagline: Track your goals and progress with a calendar and home-screen widget.
   icon: /assets/icons/progress-tracker.png
@@ -49,13 +49,13 @@
   docs:
     - title: Privacy Policy
       kind: privacy
-      url: /progress-tracker/privacy-policy
+      url: /progo/privacy-policy
     - title: Terms and Conditions
       kind: terms
-      url: /progress-tracker/terms-and-conditions
+      url: /progo/terms-and-conditions
     - title: Support
       kind: support
-      url: /progress-tracker/support
+      url: /progo/support
 
 - slug: quick-geo
   name: QuickGeo

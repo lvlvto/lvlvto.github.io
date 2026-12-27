@@ -1,0 +1,9 @@
+{
+  "routes": [
+    { "route": "/progress-tracker", "redirect": "/progo/", "statusCode": 301 },
+    { "route": "/progress-tracker/", "redirect": "/progo/", "statusCode": 301 },
+    { "route": "/progress-tracker/privacy-policy", "redirect": "/progo/privacy-policy", "statusCode": 301 },
+    { "route": "/progress-tracker/terms-and-conditions", "redirect": "/progo/terms-and-conditions", "statusCode": 301 },
+    { "route": "/progress-tracker/support", "redirect": "/progo/support", "statusCode": 301 }
+  ]
+}

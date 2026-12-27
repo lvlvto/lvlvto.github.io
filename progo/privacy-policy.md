@@ -1,7 +1,8 @@
 ---
 layout: page
 title: "Progo — Privacy Policy"
-permalink: /progress-tracker/privacy-policy
+permalink: /progo/privacy-policy
+redirect_from: /progress-tracker/privacy-policy
 ---
 
 **Last updated: March 8, 2026**
