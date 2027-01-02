@@ -4,69 +4,79 @@ title: "Fortune Cookie — Privacy Policy"
 permalink: /fortune-cookie/privacy-policy
 ---
 
-**Last updated: March 8, 2026**
+**Last updated: January 2, 2027**
 
 ## Introduction
 
-This Privacy Policy explains how the developer (“Developer”, “we”, “us”) collects, uses, and protects information when you use this mobile application (the “App”).
+Fortune Cookie (“the App”) is a fortune cookie game for Android and iOS, published by the developer (“Developer”, “we”, “us”). This policy explains what information the App handles, why, and the choices you have.
 
-By using the App, you agree to the collection and use of information in accordance with this Privacy Policy.
+The App has no accounts and never asks for your name, email address, phone number or any other personal details.
 
-## Information We Collect
+## Information stored on your device
 
-The App does not collect personally identifiable information such as your name, email address, phone number, or precise location.
+Your progress is kept on your device. We run no server that holds a copy of it:
 
-The App uses Firebase, a service provided by Google, to collect anonymous analytics and diagnostic data.
+- the fortunes you have opened and the ones you marked as favourites,
+- your cookie jar, your daily counts and your seasonal calendars,
+- your settings, such as dark mode and the hour of your daily reminder, and whether Pro is on.
 
-This data may include:
+If you use your device’s own backup, it may include this information. To delete it from the device, uninstall the App or, on Android, clear its data in system settings.
 
-app usage statistics,
+## Advertising
 
-device information (e.g. device model, operating system version),
+The free version of the App shows ads provided by Google AdMob: a banner on the home screen, occasional full-screen ads after you open a cookie, and optional rewarded ads you can choose to watch for extra cookies or a fortune. Pro has no ads.
 
-anonymized identifiers,
+To serve and measure ads and to prevent fraud, Google may collect and process:
 
-crash reports and performance data,
+- your device’s advertising ID on Android,
+- IP address and the approximate location derived from it,
+- device and app information, such as model, operating system and language,
+- ad interactions, such as impressions and taps,
+- diagnostic information about how the App and the ads perform.
 
-interaction data (e.g. which features are used).
+Google processes this data as described in [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites) and the [Google Privacy Policy](https://policies.google.com/privacy).
 
-## How We Use the Information
+## Usage and crash data
 
-Collected data is used solely to:
+The App uses Google Firebase Analytics to understand how it is used and, since version 1.8.0, Firebase Crashlytics to find crashes. These record:
 
-analyze app performance,
+- how many cookies you open in a day and which parts of the App you use, such as the collection, favourites and seasonal calendars,
+- whether the daily reminder is on, its hour, and which fortune’s notification you opened,
+- whether an ad was offered, loaded, shown or watched to the end,
+- whether you saw the Pro offer and whether you bought Pro,
+- an identifier created for this installation of the App and, on Android, the advertising ID,
+- device model, operating system, language and the approximate location derived from your IP address,
+- technical details of any crash, such as the error, the device model and the app version.
 
-identify and fix bugs and crashes,
+We use this information to fix crashes and to decide what to improve. It describes how the App is used, not who you are, and carries no name, email address or contact details. Google processes it as described in the [Firebase privacy documentation](https://firebase.google.com/support/privacy).
 
-improve functionality and user experience,
+## Purchases
 
-monitor overall app usage trends.
+Pro is an optional one-time purchase. Payment is handled entirely by Apple’s App Store or Google Play, under the terms and privacy policy of that store. We never receive or store your payment details.
 
-We do not use this data for advertising, marketing, or user profiling.
+## Your consent and choices
 
-## Data Sharing
+- Since version 1.8.0, if you are in the European Economic Area, the United Kingdom or Switzerland, the App asks for your consent through Google’s consent form before it requests any ads. You can review or change that choice at any time with “Privacy choices” in the App’s settings.
+- On iOS, the App does not ask for permission to track, so it cannot read your device’s advertising identifier (IDFA).
+- On Android, you can reset or delete your advertising ID in your device settings (Settings › Google › Ads).
 
-We do not sell, trade, or rent user data to third parties.
+## Notifications and permissions
 
-Data collected via Firebase is processed by Google in accordance with their privacy and security standards and may be stored on servers located outside your country of residence.
+Notifications are optional. They are scheduled on your device, and you can turn them off at any time in the App or in system settings. On Android, the App also asks the system to restore them after a restart.
 
-## Third-Party Services
+The App uses internet access for ads, purchases and the usage and crash data described above, and vibration when a cookie cracks. It does not access your camera, microphone, contacts, photos or precise location.
 
-The App relies on third-party services that may collect information used to identify you.
+## Data sharing and security
 
-Firebase is operated by Google LLC and is subject to Google’s Privacy Policy. We recommend reviewing Google’s privacy practices to understand how data is handled.
+We do not sell, trade or rent user data. Data collected by Google through the services above is processed by Google and may be stored on servers outside your country of residence. We take reasonable measures to protect data, but no method of electronic transmission or storage is completely secure.
 
-## Data Security
-
-We take reasonable measures to protect collected data. However, no method of electronic transmission or storage is 100% secure, and absolute security cannot be guaranteed.
-
-## Children’s Privacy
+## Children’s privacy
 
 We do not knowingly collect personal data from children.
 
-## Changes to This Privacy Policy
+## Changes to this policy
 
-We may update this Privacy Policy from time to time. Changes will be effective immediately upon posting the updated policy.
+We may update this policy from time to time. The updated version will be published at this address with a new date above.
 
 ## Contact
 
